@@ -1,4 +1,3 @@
--- Lucas Silvestre - 155525; Miriã Evangelista - 166627
 -- Semaforo 1: D_Almeida  2: P_Vargas_ida  3: P_Vargas_volta
 -- (2) = verde, (1) = amarelo, (0) = vermelho
 
