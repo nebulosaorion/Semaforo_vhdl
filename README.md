@@ -2,7 +2,7 @@
 
 Trabalho da disciplina de Sistemas Digitais: controle de três semáforos por uma máquina de estados, com botão de pedestre.
 
-**Autores:** Lucas Silvestre (155525) e Miriã Evangelista (166627)
+**Autores:** Lucas Silvestre e Miriã Evangelista
 
 ## Arquivos
 
